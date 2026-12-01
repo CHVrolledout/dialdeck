@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dial Deck: call, WhatsApp or text anyone from your home screen</title>
+<title>Dial Deck: reach anyone without opening an app</title>
 <meta name="description" content="Dial Deck is a simple Phone app for Android with a home-screen widget: call, WhatsApp or text anyone without opening an app. Call-back reminders, 21 widget themes, no internet access. Free, no ads.">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://onesectolive.com/dialdeck/">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dial Deck: call, WhatsApp or text anyone from your home screen">
+<meta property="og:title" content="Dial Deck: reach anyone without opening an app">
 <meta property="og:description" content="A simple Phone app for Android with a home-screen widget. Free, no ads, nothing leaves your phone.">
 <meta property="og:image" content="https://onesectolive.com/dialdeck/img/share.png">
 <meta property="og:url" content="https://onesectolive.com/dialdeck/">
@@ -111,6 +111,12 @@ h1 em, h2 em { font-style: italic; color: var(--blue); }
 .lead { margin: 18px 0 0; font-size: 19px; color: var(--muted); max-width: 520px; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
 .hero .feats { margin-top: 22px; }
+/* Google Play numbers, as a quiet line of information (updated daily by .github/workflows/play-stats.yml) */
+.stats { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
+.stats b { font-weight: inherit; }
+.stats .dl { color: var(--text); font-weight: 600; }
+.stats .dl, .stats .it { white-space: nowrap; }
+.stats .sep { margin: 0 3px; color: var(--line); }
 .small { margin: 14px 0 0; font-size: 14px; color: var(--faint); }
 .fan { position: relative; height: 520px; }
 .fan img {
@@ -225,6 +231,8 @@ details a { color: var(--blue); }
   .story:nth-child(even) .pic { order: 0; }
   .pic img { max-width: 220px; margin: 0 auto; }
   details { padding: 0 16px; }
+  .stats { font-size: 13px; }
+  .stats .sep { margin: 0 1px; }
 }
 </style>
 </head>
@@ -244,12 +252,14 @@ details a { color: var(--blue); }
   <section class="block hero">
     <div>
       <div class="app-id"><img src="img/icon.png" alt="" width="192" height="192"><div><b>Dial Deck</b><span>Phone app and widget for Android</span></div></div>
-      <h1>Call, WhatsApp or text anyone, <em>without opening an app</em></h1>
+      <h1>Reach anyone, <em>without opening an app</em></h1>
       <p class="lead">Dial Deck puts your favourites and recent calls on your home screen. Pick Call, WhatsApp or Message on the widget's bar, then tap a name.</p>
       <div class="actions">
         <a class="btn" href="https://play.google.com/store/apps/details?id=com.himavarshan.dialdeck" target="_blank" rel="noopener">Get it on Google Play</a>
         <a class="btn ghost" href="#different">Why it's different</a>
       </div>
+      <!-- From the Google Play page, once a day (scripts/play_stats.py) -->
+      <p class="stats"><span class="dl"><b data-play="downloads">100+</b> downloads</span> <span class="sep">·</span> <span class="it">Released <b data-play="released">Nov 6, 2026</b></span> <span class="sep">·</span> <span class="it">Updated <b data-play="updated">Nov 24, 2026</b></span></p>
       <div class="feats" aria-label="Highlights">
         <span class="feat">Home-screen widget</span><span class="feat">Call-back reminders</span><span class="feat">21 widget themes</span><span class="feat">No internet, fully private</span>
       </div>
